@@ -80,12 +80,18 @@ Sistema de gestão desenvolvido em **Python** para o trabalho final da disciplin
 
 ---
 
+## 📄 Currículo
+
+Meu currículo reúne minha formação, conhecimentos e experiências acadêmicas:
+
+- [📄 Acessar currículo — Ian Souza Lisboa](<Currículo/Currículo - Ian Souza Lisboa.pdf>)
+
+> 📌 **Aviso:** logo abaixo estão disponíveis os comprovantes dos certificados mencionados no currículo.
+
 ## 📜 Certificados
 
 - [🎓 Certificado — Escola Virtual Fundação Bradesco](<Certificados/Escola Virtual - Funda--o Bradesco.pdf>)
 - [🔬 Certificado — Feira de Ciências](<Certificados/Feira de Ciências.pdf>)
-
-> 📄 **Currículo:** em breve estará disponível aqui, com o link para este perfil e para os certificados.
 
 ---
 
