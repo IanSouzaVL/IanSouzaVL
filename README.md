@@ -18,7 +18,7 @@
 
 ## 👨‍💻 Sobre mim
 
-Meu nome é **Ian Souza Lisboa**. Fiz o **curso técnico de Informática no Instituto Federal do Piauí (IFPI)** durante o ensino médio e, atualmente, estou cursando **Análise e Desenvolvimento de Sistemas** no ensino superior.
+Meu nome é **Ian Souza Lisboa**. Fiz o **curso técnico de Informática no Instituto Federal do Piauí (IFPI)** durante o ensino médio e, atualmente, estou cursando **Análise e Desenvolvimento de Sistemas** no ensino superior - Graduação Tecnológica.
 
 Tenho interesse por programação, desenvolvimento de jogos, aplicações web e pela construção de soluções que transformam ideias em projetos funcionais. Este perfil reúne trabalhos acadêmicos e experimentos que fazem parte desse processo.
 
